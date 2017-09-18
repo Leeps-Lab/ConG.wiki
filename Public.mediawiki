@@ -449,7 +449,7 @@ Below is a list, and brief explanations of each field in the "game definition" [
 
 - '''subperiods''' - NaN or [0-n] Integer field. When set to zero the game will be in continuous time. When set to greater than 0 the total period length in seconds will be divided by the number of subperiods. So for length=300 and subperiods=5 there will be five subperiods of 300/5 (one minute) length.
 
-- '''groupSize''' - [1-n] Integer field which determines the number of players in each group. The [[Public#TheDemoExperimentStep-by-Step|number of subjects chosen when first loading ConG]] must be evenly divisible by this number.   	
+- '''groupSize''' - [1-n] Integer field which determines the number of players in each group. The [[Public#The_Demo_Experiment_StepbyStep|number of subjects chosen when first loading ConG]] must be evenly divisible by this number.   	
 
 - '''matchType''' - see [[Grouping|Grouping page]]
 
@@ -459,11 +459,11 @@ Below is a list, and brief explanations of each field in the "game definition" [
 
 - '''[[confusion#name|name]]''' - set to "pf"	
 
-- '''A''' - Integer field that sets the [[Public#Thepayofffunctiontakestheform|payoff function parameter "A"]].	
+- '''A''' - Integer field that sets the [[Public#The_payoff_function_takes_the_form|payoff function parameter "A"]].	
 
-- '''smin''' - Integer field that sets the [[Public#Thepayofffunctiontakestheform|payoff function parameter "sMin"]].	
+- '''smin''' - Integer field that sets the [[Public#The_payoff_function_takes_the_form|payoff function parameter "sMin"]].	
 
-- '''smax''' - Integer field that sets the [[Public#Thepayofffunctiontakestheform|payoff function parameter "sMax"]].	
+- '''smax''' - Integer field that sets the [[Public#The_payoff_function_takes_the_form|payoff function parameter "sMax"]].	
 
 - '''min''' - Integer field. Along with 'max', this scales the flow payoffs display chart. This value notes the smallest value plotted on the Y-axis
 
@@ -477,7 +477,7 @@ Below is a list, and brief explanations of each field in the "game definition" [
 
 - '''chatroom''' - [TRUE FALSE] Boolean field that determine whether or not the addition chat window will be open and available during the period. If set to TRUE, a chatroom window will appear. Currently, there are two chatroom option,	
 
-- '''freeChat''' - [TRUE FALSE] If the "chatroom" field above is set to TRUE, this boolean field determine which type of chatroom available during the period. Under "TRUE" the [[Public#PeriodFive-FullCommunication-FreeStyleChatWindow|unlimited chatbox]] is available. Under "False", only the [[Public#PeriodFour-LimitedCommunication-CannedResponseChat|canned-response chatbox]] is available. 	
+- '''freeChat''' - [TRUE FALSE] If the "chatroom" field above is set to TRUE, this boolean field determine which type of chatroom available during the period. Under "TRUE" the [[Public#Period_Five__Full_Communication__Free_Style_Chat_Window|unlimited chatbox]] is available. Under "False", only the [[Public#Period_Four__Limited_Communication__Canned_Response_Chat|canned-response chatbox]] is available. 	
 
 - '''initial''' – [0-1] A real number between zero and one, inclusive, that set’s all player’s initial endowment each period. The endowment is scaled to sMin and sMax (example; with sMin=0, sMax=25 and initial=0.2, each player will start with 5). The setting is global, applied to all players. Per-player endowments require additional configuration. 
 
