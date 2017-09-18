@@ -1,10 +1,10 @@
-== name ==
+= name =
 - '''name''' A field that can take arbitrary labeling text (commas may confuse reading of the CSV file, avoid their use) 
 - This field is for the arbitrary labeling of recorded experimental data - the 'name' chosen for each period is simply carried through to the final experimental output file, and does not affect the experiment otherwise. In the output file produced by your experiment, this name will appear by that period's data. During one's data analysis this field may be helpful in differentiating various treatments. 
 - The name field defaults to the empty string (nothing) and may be left out of the config file without issue. 
 
 ----
-== percentChangePerSecond ==
+= percentChangePerSecond =
 [NaN] or [0,Inf]. A field set to Not-a-Number or a real number bettween zero and infinity, inclusive. This fields controls the speed at which a user's selection of a new strategy is realized in the experiment. Using this field, experimenters can range from instantaneous change, to extremely slow movement from one's initial strategy to the subject's selected target strategy.  
 - When the period is in '''discrete time''' the percentChangePerSecond field is not applicable, set this field to NaN.  
 - When the period is in '''continuous time''', the percentChangePerSecond field controls the '''speed''' at which a user's strategy reaches their selected target. It determines the length, relative to the total strategy space, a user's action will move in a second. For example, if the strategy spaces ranges from 0 to 100 and if "percentChangePerSecond" is set to 0.15, the it would take one second for the strategy to move from 0 to 15, or from 100 to 85, or from 45 to 70, etc.
@@ -16,7 +16,7 @@
 
 ----
 
-=== grid ===
+= grid =
 [NaN] or [0, 1.0]. Default=NaN. If not NaN (i.e. a number from 0 to 1.0, will grid off the strategy space at the given increments. To compute the number of grid points, you can use the equation grid = 1 / (n - 1), where n is the number of points required. E.g. if you want 10 grid-points, you should set grid to (1 / (10 - 1)) = 1/9 = ~0.1111111.
 
 ----
