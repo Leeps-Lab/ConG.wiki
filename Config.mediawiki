@@ -8,20 +8,20 @@ This page discusses and provides examples of ConG configuration files. We will p
 
 The config is a flat csv-formatted file - easily editable via any spreadsheet software - with a top-row header defining the fields to be defined in the experiment. The rows below the header are period by period definitions of the experiment session subjects interact with. These period by period definitions allow for the possibility of treatment variations or subject block randomization between periods.
 
-'''Time Between Periods'''. The Control.jar program allows experimenters to "Autostart" periods. When Autostart is selected (via a check in a checkbox), as one period ends the next period will automatically start after a ten second delay. With Autostart unchecked, each period must be manually started by the experimenter via the Control.jar program. ([http://leeps.ucsc.edu/cong/attachment/wiki/ServerUse/Screenshot-Control-Highlighted-Periods.png See linked screen capture of the Control.jar interface], the highlighted section is where experimenters may start, stop, pause and autostart periods.)
+'''Time Between Periods'''. The Control.jar program allows experimenters to "Autostart" periods. When Autostart is selected (via a check in a checkbox), as one period ends the next period will automatically start after a ten second delay. With Autostart unchecked, each period must be manually started by the experimenter via the Control.jar program. ([https://github.com/Leeps-Lab/ConG/blob/master/wiki-images/ServerUse/Screenshot-Control-Highlighted-Periods.png See linked screen capture of the Control.jar interface], the highlighted section is where experimenters may start, stop, pause and autostart periods.)
 
 '''What if I didn't include a column?''' If a column is not included in a configuration file, then ConG will refer to that field's default setting. Defaults vary by field, but if an experimenter is particularly concerned with the value of a field, they should define it in the configuration file.  
- Examples:
+Examples:
 
-  - The "name" column of a configuration file is useful for data analysis, but has no effect on an experiment session, thus the column may be omitted from a configuration file without issue. However, the experiment Ticks file (the record of subject actions) will include a "name" column, and values in this column will all be the default for "name", an empty string. 
-  - The default for [[Grouping#Singlepopulation|matchType is self.]] That is, should a configuration file fail to include a column for "matchType", then ConG will default this value to "self". Should an experimenter want to ensure the period is a two population game (matchType=pair) they should include the matchType column. 
-  - With the "matrix2x2" payoff function, the configuration file must also include the additional payoff parameters of min, max, Aa, Ab and so forth (see below). However, if the matrix2x2 payoff function is not used, then the configuration file need not include these additional columns associated with the matrix2x2 payoff function. 
+- The "name" column of a configuration file is useful for data analysis, but has no effect on an experiment session, thus the column may be omitted from a configuration file without issue. However, the experiment Ticks file (the record of subject actions) will include a "name" column, and values in this column will all be the default for "name", an empty string. 
+- The default for [[Grouping#Singlepopulation|matchType is self.]] That is, should a configuration file fail to include a column for "matchType", then ConG will default this value to "self". Should an experimenter want to ensure the period is a two population game (matchType=pair) they should include the matchType column. 
+- With the "matrix2x2" payoff function, the configuration file must also include the additional payoff parameters of min, max, Aa, Ab and so forth (see below). However, if the matrix2x2 payoff function is not used, then the configuration file need not include these additional columns associated with the matrix2x2 payoff function. 
 
 -----
 
-== Header
+== Header ==
 
-Immediately below is an example of a full .CSV config file for the Public Goods game in an html table format. We have [[Public|painstakingly documented this game on another page]]. [raw-attachment:wiki:Public:PublicGoods.csv  Download the full .CSV file here]. 
+Immediately below is an example of a full .CSV config file for the Public Goods game in an html table format. We have [[Public|painstakingly documented this game on another page]]. [https://github.com/Leeps-Lab/ConG/blob/master/wiki-images/Public/PublicGoods.csv  Download the full .CSV file here]. 
 
 Note the top row Header (emboldened) below.
 
@@ -264,7 +264,7 @@ ConG will run periods in the order in which they appear in the configuration fil
 | ...
 |}
 
-== "Paid" Periods - Practice and Pilot Periods
+== "Paid" Periods - Practice and Pilot Periods ==
 
 If the paid Boolean is set to TRUE, then that period's earning will be added to the payoffs table produced at the end of the experiment. If this field is set to FALSE, then points earned in this period will not be added to the subject payoffs table. 
 
@@ -345,7 +345,7 @@ Modifications to the configuration file allow for ConG to support arbitrary symm
 
 === 2x2 Symmetric Matrix Games ===
 
-First we will look at an example of a configuration file from a sample symmetric 2x2 matrix game. For more information about symmetric matrix 2x2 games in ConG checkout [wiki:matrix2x2 this page.] 
+First we will look at an example of a configuration file from a sample symmetric 2x2 matrix game. For more information about symmetric matrix 2x2 games in ConG checkout [[matrix2x2|this page.]] 
 
 The '''payoffFunction''' column specifies the type of payoff function used. There are two possible options: '''matrix2x2''' and '''sum''' (additional payoff functions are possible with [[Extensibility|ConG extensibility]]). Under '''matrix2x2''', ConG will run a symmetric 2x2 matrix game. (Note that the following columns ''must follow'' the payoff function column - failure to do this will likely result in an error.) 
 - '''min''' and '''max''' specify the maximum and minimum values on the Y-axis of the payoff flow chart (see [[matrix2x2]] for examples of the payoff flow chart with min of 0 and max of 17).
