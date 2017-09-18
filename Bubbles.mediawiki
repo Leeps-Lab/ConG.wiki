@@ -58,9 +58,9 @@ Below is an HTML table abstraction example of how a CSV config file might look:
 
 == Compatible Payoff Functions ==
 
-The payoff function most strongly related to the Bubbles strategy selector is [wiki:SumPayoffFunction Sum], also known as "Cournot" games.  Since the total of all subjects' strategies play a part in determining each individual subject's payoff, the "potential" curve varies as subjects change their strategies; a subject is rarely able to stay at one strategy for an extended period of time, since the movements of all the other subjects cause the peak of the subject's own curve to shift.
+The payoff function most strongly related to the Bubbles strategy selector is [Sum|SumPayoffFunction], also known as "Cournot" games.  Since the total of all subjects' strategies play a part in determining each individual subject's payoff, the "potential" curve varies as subjects change their strategies; a subject is rarely able to stay at one strategy for an extended period of time, since the movements of all the other subjects cause the peak of the subject's own curve to shift.
 
-For more information about selector/payoff function compatibility go here: [wiki:Selector-PayoffFunction_Compatibility]
+For more information about selector/payoff function compatibility go here: [Selector-PayoffFunction_Compatibility]
 ----
 
 == Discrete/Continuous Differences ==
