@@ -1,0 +1,8 @@
+= Agents =
+
+Agents are a stress testing feature which is available when using the Test.jar. They are completely disabled in the Control-Client experiment version, to prevent subject from activating it by accident. The agents will try to maximize their points by using iterative best response with some random jitter to provide some noise. They are strictly for testing config files before any subjects begin to use them. They can be enabled by hitting '''crtl+a''' with a client window selected.
+
+
+[[https://github.com/Leeps-Lab/ConG/blob/master/wiki-images/Agents/hightlighted-agent.png]]
+
+In the lower left corner the agent's status is displayed (either on or off) along with the FPS. The agents provide a mildly interesting input to allow the experimenter to see if his/her config file is working as intended. The agents are not designed to produce data which is meaningful for analysis, just verification that the config is not broken.
