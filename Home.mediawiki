@@ -1,5 +1,7 @@
 = ConG: Continuous-Time Games for Experimental Economics. = 
 
+'''ConG is no longer maintained by the LEEPS lab.''' The ConG source code and wiki is maintained here for reference, but LEEPS has not supported ConG since 2015. LEEPS has moved all of its experiments to the [http://www.otree.org/ oTree] experiment framework.
+
 ConG is a suite of programs for running experiments with human subjects who interact strategically in real time. It uses graphics intensively to create a variety of strategic environments, and allows subjects to continuously change and adapt their strategies. ConG permits several different ways to specify payoff functions, including arbitrary symmetric bimatrix games. Innovative strategy selectors give the option to display a wide variety of information in a compact manner. Finally, ConG has support for running games in both continuous and discrete time, allowing a direct comparison between the two treatments. 
 
 ConG is developed by the LEEPS Lab, and funded through NSF grant SES-0925039. It is easy to use for experimenters as well as subjects. Experimenters write specifications in a human editable CSV file, loadable in any spreadsheet editor. No installation is required, and a demo experiment can be launched within minutes. We invite you to try it for yourself, to download the current version, and run some of the examples below. Then you will be prepared to design and run your own experiment.
