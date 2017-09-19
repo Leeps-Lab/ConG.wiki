@@ -1,0 +1,22 @@
+= Selector / Payoff Function Compatibility =
+
+The chart lists existing payoff functions on the vertical axis and action selectors on the horizontal axis. Comments note whether or not particular selector/payoff-functions combinations are compatible with one another.
+
+{| 
+|
+| [[heatmap2d]] 
+| [[Bubbles|bubbles]] 
+| [[Pure|pure]] 
+|- 
+|   [[matrix2x2]]
+| Yes 
+| No 
+| Yes 
+|- 
+|   [[SumPayoffFunction|sum]]
+| Unclear 
+| Yes 
+| No 
+|}
+
+*'''Note:''' The sum payoff function technically does work with heatmap2d and pure selectors, but this configuration is difficult for subjects to understand intuitively (and difficult to explain), and is undocumented for now.
