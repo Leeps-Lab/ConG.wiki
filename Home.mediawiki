@@ -62,7 +62,6 @@ These files are placed in the same folder as the Control.jar or Test.jar file th
 Here, we discuss how ConG may be used to create experiments not implementable via existing configuration file settings. This requires a syntactically correct .java file describing the experiment's payoff function and graphic display (requiring some java programming experience), and a properly formatted config file. A good way to get started with such an endeavor is to work off one of the examples of ConG's extensibility feature we've prepared. 
 *[[Extensibility|ConG Extensibility]] - overview of extensibility with ConG. 
 **[[public-goods-extensibility-example|Public Goods Example]] - Using ConG's extensibility feature to create a simple public goods (voluntary contribution mechanism) game. 
-**[[hotelling-extensibility-example|Hotelling Example link]] - Using the extensibility feature to create Hotelling spatial competition game (players competing over a single, finite, bounded spectrum of possible positions).
 **[[extensibility-skills|Programming Skills Required to Extend ConG]] - A list of skills/experience required and desired from a programmer seeking to implement an extension of ConG. 
 
 = Misc =
