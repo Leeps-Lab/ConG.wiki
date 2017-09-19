@@ -163,7 +163,7 @@ The table below outlines the second "period definition" row of the [https://gith
 
 '''Figure''' - In the figure below we can see player one has unfortunately selected the non-dominant strategy and the second player is reaping the benefits. Current earnings and previous earnings are visible and are incidentally the same for the one-shot game. The "pure" selector with choices between strategies A and B is clearly visible as well as the 2x2 payoff matrix of this prisoner's dilemma game.
 
- [[https://github.com/Leeps-Lab/ConG/blob/master/wiki-images/ConG_Dilemma/Screenshot-CONG%2520-%2520client_1%2520test.4.png]] 
+[[https://github.com/Leeps-Lab/ConG/blob/master/wiki-images/ConG_Dilemma/Screenshot-CONG%2520-%2520client_1%2520test.4.png]] 
 
 
 
