@@ -1,0 +1,14 @@
+= Programming Skills / Experience Required to Extend ConG =
+
+With some Java programming expertise, one can use ConG to implement any payoff function and take the current game state, (i.e. the full account of current and previous action profiles) to draw novels display environments. For example, the LEEPS lab has had several undergraduates in the second year of a Computer Science major successfully modify experiments using this system, using ConG software to conduct Hotelling spatial competition experiments. We have also implemented games involving payoff functions that morph continuously within a single period, e.g., from a coordination game at the beginning of the period to a social dilemma by the end of the period.
+
+'''Skills Required'''
+*The extensibility feature is designed such that a programmer with a minimum of Java programming experience, and knowledge of basic computer data structures (lists, associative arrays) can begin to modify existing experiments and write their own. 
+*A solid grasp of object-oriented programming models should be able to successfully modify ConG.  This would likely be a 2nd year computer science student who has taken an intro to programming class and an intro to data structures class. (At UC Santa Cruz, those classes would be CMPS 12A and CMPS 12B)
+*Familiarity with game design and draw loop architecture.
+
+'''Skills Desired'''
+*A class on abstract data types would be desired (CMPS 101 at UC Santa Cruz).
+*ConG uses Processing libraries for some of the drawing. Thus basic knowledge of that would be good, but not necessary. 
+*ConG uses the Java AWT library for most of the drawing.
+*Basic knowledge of using Subversion and an IDE (integrated development environment) would be nice as well.
