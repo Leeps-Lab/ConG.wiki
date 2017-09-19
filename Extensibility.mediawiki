@@ -4,9 +4,7 @@ This page outlines how ConG may be extended for use in experiments not possible 
 
 Code from Example Experiments:
 
-- [[public-goods-extensibility-example|Public Goods Game]]
-
-- [[hotelling-extensibility-example|Hotelling Spatial Competition Game]]
+*[[public-goods-extensibility-example|Public Goods Game]]
 
 If you are interested in using ConG to implement your own experiment, but don't have the programming skills needed to extend ConG, we suggest hiring a programmer with the following skills and/or experience.
 
