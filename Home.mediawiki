@@ -85,4 +85,3 @@ See our page on [[System_Requirements|System Requirements]]
 = '''Download CONG''' =
 
 *[https://github.com/Leeps-Lab/ConG/raw/master/ConGv1.3.0.zip Download Version 1.3.0]
-*Questions and comments should be directed to leeps@ucsc.edu.
